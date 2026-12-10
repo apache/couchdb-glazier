@@ -82,7 +82,7 @@ C:\tools\msys64\msys2_shell.cmd -defterm -no-start -mingw64 -where $DOWNLOAD_DIR
 Write-Output "#################################`n`n"
 
 # Extract sources
-Write-Output "######## EXTRACT SORUCES ########"
+Write-Output "######## EXTRACT SOURCES ########"
 arc unarchive $(Join-Path $DOWNLOAD_DIR "apache-couchdb-*.tar.gz" -Resolve) "$DOWNLOAD_DIR"
 Write-Output "#################################`n`n"
 
