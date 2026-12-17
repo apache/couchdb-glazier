@@ -60,7 +60,7 @@ $ProgressPreference = 'SilentlyContinue'
 Write-Output "Downloading Erlang ..."
 Invoke-WebRequest -Uri $erlBuildUri -OutFile "$erlBuildFile"
 Write-Output "Installing Erlang ..."
-Start-Process -Wait -Filepath "$erlBuildFile" -ArgumentList "/S /D=${erlInstallPath}"
+Expand-Archive -Path "$erlBuildFile" -DestinationPath "${erlInstallPath}"
 
 # Download and install Elixir
 Write-Output "Downloading Elixir ..."
